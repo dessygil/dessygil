@@ -84,11 +84,11 @@ Please feel free to reach out through any of the below channels and ask me anyth
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Your Ring Says You&#39;re Stressed. Did It Actually Measure Cortisol?](https://dev.to/dessygil/your-ring-says-youre-stressed-did-it-actually-measure-cortisol-k6e)
 - [The patch lowered blood sugar. Did the insulin keep its shape?](https://dev.to/dessygil/the-patch-lowered-blood-sugar-did-the-insulin-keep-its-shape-5dnk)
 - [Three vials, one microscope slot: using circular dichroism to choose what gets imaged](https://dev.to/dessygil/three-vials-one-microscope-slot-using-circular-dichroism-to-choose-what-gets-imaged-1nid)
 - [This hemoglobin held oxygen more tightly. So how did it let go faster?](https://dev.to/dessygil/this-hemoglobin-held-oxygen-more-tightly-so-how-did-it-let-go-faster-ld3)
 - [SUPR-DSF or Prometheus Panta: Which Three Buffers Go in the Fridge?](https://dev.to/dessygil/supr-dsf-or-prometheus-panta-which-three-buffers-go-in-the-fridge-1ei4)
-- [Aunty vs. SUPR-DSF: Should you measure particle size in every formulation or just the finalists?](https://dev.to/dessygil/aunty-vs-supr-dsf-should-you-measure-particle-size-in-every-formulation-or-just-the-finalists-2li9)
 <!-- BLOG-POST-LIST:END -->
     
 # Recent GitHub Activity 
