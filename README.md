@@ -84,11 +84,11 @@ Please feel free to reach out through any of the below channels and ask me anyth
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [AlphaFold Gave You Two Structures. What Changes When a Partner Binds?](https://dev.to/dessygil/alphafold-gave-you-two-structures-what-changes-when-a-partner-binds-1ieh)
 - [A CD Spectrometer Can Serve a Lab for 20 Years. What Should Replace Yours?](https://dev.to/dessygil/a-cd-spectrometer-can-serve-a-lab-for-20-years-what-should-replace-yours-411j)
 - [Your Ring Says You&#39;re Stressed. Did It Actually Measure Cortisol?](https://dev.to/dessygil/your-ring-says-youre-stressed-did-it-actually-measure-cortisol-k6e)
 - [The patch lowered blood sugar. Did the insulin keep its shape?](https://dev.to/dessygil/the-patch-lowered-blood-sugar-did-the-insulin-keep-its-shape-5dnk)
 - [Three vials, one microscope slot: using circular dichroism to choose what gets imaged](https://dev.to/dessygil/three-vials-one-microscope-slot-using-circular-dichroism-to-choose-what-gets-imaged-1nid)
-- [This hemoglobin held oxygen more tightly. So how did it let go faster?](https://dev.to/dessygil/this-hemoglobin-held-oxygen-more-tightly-so-how-did-it-let-go-faster-ld3)
 <!-- BLOG-POST-LIST:END -->
     
 # Recent GitHub Activity 
