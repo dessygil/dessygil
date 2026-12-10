@@ -84,11 +84,11 @@ Please feel free to reach out through any of the below channels and ask me anyth
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [How FastHDX Helped Researchers Test Three Models of One Protein](https://dev.to/dessygil/how-fasthdx-helped-researchers-test-three-models-of-one-protein-4a13)
 - [Can You Predict a Bispecific Antibody’s Thermal Stability From Its Parents?](https://dev.to/dessygil/can-you-predict-a-bispecific-antibodys-thermal-stability-from-its-parents-m7g)
 - [AlphaFold Gave You Two Structures. What Changes When a Partner Binds?](https://dev.to/dessygil/alphafold-gave-you-two-structures-what-changes-when-a-partner-binds-1ieh)
 - [A CD Spectrometer Can Serve a Lab for 20 Years. What Should Replace Yours?](https://dev.to/dessygil/a-cd-spectrometer-can-serve-a-lab-for-20-years-what-should-replace-yours-411j)
 - [Your Ring Says You&#39;re Stressed. Did It Actually Measure Cortisol?](https://dev.to/dessygil/your-ring-says-youre-stressed-did-it-actually-measure-cortisol-k6e)
-- [The patch lowered blood sugar. Did the insulin keep its shape?](https://dev.to/dessygil/the-patch-lowered-blood-sugar-did-the-insulin-keep-its-shape-5dnk)
 <!-- BLOG-POST-LIST:END -->
     
 # Recent GitHub Activity 
